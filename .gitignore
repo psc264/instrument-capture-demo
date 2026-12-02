@@ -1,0 +1,20 @@
+# Virtual Environment
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Build Output
+build/
+dist/
+
+# PyInstaller
+*.spec
+
+# Runtime Data
+data/*.db
+logs/*.log
+
+# VS Code
+.vscode/
